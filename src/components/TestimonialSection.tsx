@@ -1,6 +1,6 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import testimonialImg from "@/assets/testimonial-portrait.jpg";
+import testimonialImg from "@/assets/1.jpg";
 
 const quartOut = [0.22, 1, 0.36, 1] as const;
 

@@ -1,6 +1,6 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useEffect, useState } from "react";
-import impactImg from "@/assets/impact-section.jpg";
+import impactImg from "@/assets/2.jpg";
 
 const quartOut = [0.22, 1, 0.36, 1] as const;
 

@@ -2,7 +2,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import { useRef, useEffect, useState } from "react";
 import heroBg from "../assets/hero-bg.jpg";
-import image8 from "../assets/8.jpg";
+import image8 from "../assets/8.JPG";
 
 const quartOut = [0.22, 1, 0.36, 1] as const;
 

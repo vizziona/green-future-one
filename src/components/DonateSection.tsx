@@ -1,6 +1,6 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import donateImg from "@/assets/donate-section.jpg";
+import donateImg from "@/assets/3.jpg";
 
 const quartOut = [0.22, 1, 0.36, 1] as const;
 
