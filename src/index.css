@@ -94,8 +94,14 @@
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply text-foreground;
     font-family: var(--font-body);
+    background-color: hsl(150 40% 12%); /* Match hero background to prevent flash */
+  }
+
+  #root {
+    min-height: 100vh;
+    background-color: hsl(150 40% 12%); /* Ensure root also has hero background */
   }
 
   h1, h2, h3, h4, h5, h6 {
